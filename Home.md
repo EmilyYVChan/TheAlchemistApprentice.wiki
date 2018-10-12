@@ -32,11 +32,11 @@ been operated or not. This class is not attached to any game object, but is inst
 
 * **JournalData:** To track and persist the information of potions that the player has already inspected. 
 
-* **TutorialManagerDiagnose:** To manage the tutorial pop-up guides in the tutorial diagnose scene.
+* **TutorialManagerDiagnose:** To manage the tutorial pop-up guides in the tutorial Diagnose stage.
 
-* **TutorialManagerExecute:** To manage the tutorial pop-up guides in the tutorial execute scene.
+* **TutorialManagerExecute:** To manage the tutorial pop-up guides in the tutorial Execute stage.
 
-* **TutorialManagerInspect:** To manage the tutorial pop-up guides in the tutorial inspect scene.
+* **TutorialManagerInspect:** To manage the tutorial pop-up guides in the tutorial Study stage.
 
 * **Help (folder)**
      * **HelpController:** To manage the interactions when the player opens, explores and closes the help menu.
