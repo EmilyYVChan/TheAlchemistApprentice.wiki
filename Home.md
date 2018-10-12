@@ -34,7 +34,7 @@ been operated or not. This class is not attached to any game object, but is inst
 
 * **TutorialManagerDiagnose:** To manage the tutorial pop-up guides in the tutorial Diagnose stage.
 
-* **TutorialManagerExecute:** To manage the tutorial pop-up guides in the tutorial Execute stage.
+* **TutorialManagerExecute:** To manage the tutorial pop-up guides in the tutorial Operate stage.
 
 * **TutorialManagerInspect:** To manage the tutorial pop-up guides in the tutorial Study stage.
 
