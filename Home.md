@@ -1,10 +1,10 @@
 This project was developed in Unity 2018.1.2f1. 
 
-#Setup
+# Setup
 1. Clone this project.
 2. Open the project in Unity.
 
-#Scripts
+# Scripts
 
-#To create a new level
+# To create a new level
 
