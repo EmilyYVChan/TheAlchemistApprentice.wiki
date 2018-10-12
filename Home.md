@@ -35,4 +35,15 @@ This project was developed in Unity 2018.1.2f1.
 
 
 # To create a new level
-* 
+_This is a rough guide on how to get started on creating a new level. We also recommend to look at Levels 1 and 2 as examples._
+Each scene in the level needs...
+* A SceneLoader script. We typically put this script as a component in the Main Camera object.
+* A CurrentSceneManager prefab. 
+* A Background prefab.
+* For the scripts of button components in the following prefabs, please follow exactly as per Levels 1 or 2)
+     * A CanvasJournal prefab 
+     * A JournalController prefab
+     * A CanvasHelp prefab
+     * A HelpController prefab
+* You would also need to make a copy of CanvasInspectLevel1 in your new level. For the scripts of the 
+
