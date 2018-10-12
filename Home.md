@@ -20,6 +20,9 @@ This project was developed in Unity 2018.1.2f1.
 
 * **Help (folder)**
      * **HelpController:** To manage the interactions when the player opens, explores and closes the help menu.
+
+* **Journal (folder)**
+
      * **ComponentsListControl:** Updates the Components view in the Journal with the latest info about potions that the player has already inspected.
 
      * **JournalController:** To manage the interactions when the player opens, explores and closes the journal. 
