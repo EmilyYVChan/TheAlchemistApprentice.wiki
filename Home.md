@@ -1,6 +1,7 @@
-This project was developed in Unity 2018.1.2f1. 
+
 
 # Setup
+This project was developed in Unity 2018.1.2f1. 
 1. Clone this project.
 2. Open the project in Unity.
 
