@@ -6,6 +6,26 @@ This project was developed in Unity 2018.1.2f1.
 2. Open the project in Unity.
 
 # Scripts
+* **PotionScript:** Script that controls the behaviour of a potion when studied. To be attached to every potion in the Study stage in each level.
+
+* **ExecutePotionScript:** Extends PotionScript, and controls the behaviour of a potion when operated. To be attached to every potion in the Operate stage in each level.
+
+* **DiagnosePotionScript:** Extends ExecutePotionScript, and controls the behaviour of a potion when diagnosed. To be attached to every potion in the Diagnose stage in each level.
+
+* **DialogueScript:** Provides functions to disable the dialogue game object and clean up its children. To be attached to the dialogue game object in every scene.
+
+* **ExecutePathSelectScript:** Controls the behaviour of an initial input when selected in the Operate stage. This includes setting and highlighting the current execution path, clearing stoppers on the other execution paths etc. Upon initialisation, it sets its RunOneStep function as the listener for Run 1 Step button in the scenes. To be attached
+to every clickable input in the Operate stage in each level.
+
+* **PotionPathIndexPair:** An object class that contains a potion's name and a path index of an execution path in the Operate stage. Since a potion can be operated multiple times on diffierent execution paths (with different input combinations) in the Operate stage, both potion name and path index are needed to uniquely identify whether a formula has
+been operated or not. This class is not attached to any game object, but is instantiated in code. It overrides Equals() to return true for any two PotionPathIndex objects that contain the same potion and the same path index.
+
+* **LevelData:** This is a static data class that is purely used to persist data used across scenes in each level. Getter and Setter functions are provided for each data that it persists. ClearLevelData() should be called when leaving a level.
+
+* **ResultBoundary:** A simple script that allows programmers to set the lower and upper boundary for granting one, two or three stars in the Diagnose stage. To be attached to the CanvasResult game object in the Diagnose stage in each level.
+
+* **SceneLoader:** A script that provides various functions to load scenes. To be attached to the Main Camera game object in each scene. 
+
 * **CurrentSceneManagerScript:** To update the Round and Mana points text in the UI, as appropriate.
 
 * **CursorScript:** To change the appearance of the cursor, between the default and the pointer-look, when the cursor is hovered over a clickable object (e.g. potions, journal, help menu).
