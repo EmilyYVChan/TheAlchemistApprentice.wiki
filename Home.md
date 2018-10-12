@@ -73,3 +73,5 @@ Each scene in the level needs...
 * Design and create the three Graph objects for the level (e.g. Level1GraphInspect, Level1GraphExecute, Level1GraphDiagnosis for the Study, Operate and Repair stage respectively). The scripts that are required to be attached to objects are described in the **Scripts** section earlier.
 
 
+# Credits
+Most images of the alchemy elements in the game are credited to [Little Alchemy](https://littlealchemy.com/)
