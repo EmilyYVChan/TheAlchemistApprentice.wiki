@@ -65,5 +65,11 @@ Each scene in the level needs...
      * A JournalController prefab
      * A CanvasHelp prefab
      * A HelpController prefab
-* You would also need to make a copy of CanvasInspectLevel1 in your new level. For the scripts of the 
+* You would also need to make a copy of CanvasInspectLevel1 prefab in your new level's Study stage. For the scripts in this prefab, please follow exactly as per Level 1 except for the following required modifications:
+     * RoundButtons --> Button(Script) component --> On Click() should load the appropriate scene when the Study/Operate/Repair button is clicked.
+     * TopPanelInspect should be updated with the max available Mana points (for the Study stage of the level) and the expected product (icon and text). 
+     * Create the UIs of the formulas on the graph in the Study stage, for when the player has clicked on potions. 
+     * Please do a similar thing for your new level's Operate and Repair stage as well. 
+* Design and create the three Graph objects for the level (e.g. Level1GraphInspect, Level1GraphExecute, Level1GraphDiagnosis for the Study, Operate and Repair stage respectively). The scripts that are required to be attached to objects are described in the **Scripts** section earlier.
+
 
